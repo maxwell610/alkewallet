@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <title>AlkeWallet! tu billetera digital mas conveniente</title>
+    
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <header>
+      
+
+ <!-- Navegador -->       
+    <nav id="navbar" class="navbar navbar-expand-lg navbar-nav-scroll fixed-top bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand navbar-nav-scroll" href="index.html">AlkeWallet</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+                <a class="nav-link active" aria-current="page" href="login.html">Inicio de sesión</a>
+                <a class="nav-link" href="registrate.html">Registrate</a>
+                
+        </div>
+    </div>
+    </nav>
+    
+    </header>
+
+
+
+<!-- Titulo y pie de texto -->
+    <h1>Transaction History</h1>
+    <ul id="transaction-list"></ul>
+     <div class="container mt-3">
+            <div class="row">
+                <div class="col-12 ">
+                    <h1>Regístrate en AlkeWallet y gestiona tu dinero de forma simple y segura</h1>
+
+                <p>    
+                    AlkeWallet es una billetera digital diseñada para facilitar la administración de tu dinero en un entorno seguro, rápido y confiable. Al registrarte, podrás acceder a una plataforma que te permite realizar transferencias, revisar tu historial de transacciones y gestionar tus fondos desde cualquier lugar. Como empresa, AlkeWallet trabaja con altos estándares de seguridad y tecnología para ofrecerte una experiencia transparente, eficiente y centrada en el usuario, ayudándote a tener un mayor control sobre tus finanzas digitales..
+                </p>
+                </div>
+            </div>
+    </div>
+
+
+<!-- 
+Formulario de registro
+-->
+
+
+   <form id="registroForm" class="row g-3 needs-validation mt-3 mb-3" novalidate>
+        <div class="col-md-4">
+            <label for="validationCustom01" class="form-label">Nombres</label>
+            <input type="text" class="form-control" placeholder="Ingresa ambos nombres" id="validationCustom01" value="" required>
+            <div class="valid-feedback">
+            Porfavor ingresa tus nombres (AMBOS).
+            </div>
+        </div>
+        <div class="col-md-4">
+            <label for="validationCustom02" class="form-label">Apellidos</label>
+            <input type="text" class="form-control" placeholder="Ingresa tus dos apellidos"id="validationCustom02" value="" required>
+            <div class="valid-feedback">
+            Porfavor ingresa tus apellidos (AMBOS).
+            </div>
+        </div>
+        <div class="col-md-4">
+            <label for="email" class="form-label">Correo electronico</label>
+            <div class="input-group has-validation">
+            <span class="input-group-text" id="inputGroupPrepend"></span>
+            <input type="email" class="form-control" id="email" placeholder="ejemplo.prueba@texto.123" list="emailDomains" required>
+            <datalist id="emailDomains">
+                <option value="gmail.com">
+                <option value="yahoo.com">
+                <option value="outlook.com">
+                <option value="hotmail.com">
+                <option value="icloud.com">
+            </datalist>
+            <div class="invalid-feedback">
+                Porfavor ingresa un correo valido.
+            </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+        <label for="validationCustom05" class="form-label">Contraseña</label>
+        <input type="password" class="form-control" id="validationCustom05" placeholder="Ingresa tu contraseña" required>
+        <div class="invalid-feedback">
+            Por favor ingresa una contraseña válida.
+        </div>
+</div>
+        <div class="col-md-6">
+            <label for="validationCustom03" class="form-label">Direccion</label>
+            <input type="text" class="form-control" placeholder="Ingresa tu direccion completa" id="validationCustom03" required>
+            <div class="invalid-feedback">
+            Porfavor ingresa un domicilio valido.
+            </div>
+        </div>
+        <div class="col-md-3">
+            <label for="validationCustom04" class="form-label">Region</label>
+            <select class="form-select" id="validationCustom04" required>
+            <option selected disabled value="">Escoge tu region</option>
+            <option>1ra Region</option>
+            <option>2da Region</option>
+            <option>3ra Region</option>
+            <option>4ta Region</option>
+            <option>5ta Region</option>
+            <option>6ta Region</option>
+            <option>7ta Region</option>
+            <option>8va Region</option>
+            <option>9na Region</option>
+            <option>10ta Region</option>
+            <option>11ta Region</option>
+            <option>12ta Region</option>
+            </select>
+            <div class="invalid-feedback">
+            Please select a valid state.
+            </div>
+        </div>
+        
+        <div class="col-12">
+            <div class="form-check">
+            <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
+            <label class="form-check-label" for="invalidCheck">
+                Acepto los terminos y condiciones de AlkeWallet. Derechos reservados.
+            </label>
+            <div class="invalid-feedback">
+                You must agree before submitting.
+            </div>
+            </div>
+        </div>
+        <div class="col-12">
+            <button class="btn btn-primary" type="submit">Registrarme</button>
+            <button type="button" class="btn btn-danger mt-2" onclick="localStorage.removeItem('usuarioAlkeWallet')">
+            Borrar datos guardados
+            </button>
+        </div>
+    </form>
+
+<!-- 
+Formulario de registro js pa guardar informacion en local storage
+-->
+    <script>
+    const form = document.getElementById("registroForm");
+
+    form.addEventListener("submit", function (event) {
+    event.preventDefault(); // evita recargar la página
+
+    const datosUsuario = {
+        nombres: document.getElementById("validationCustom01").value,
+        apellidos: document.getElementById("validationCustom02").value,
+        email: document.getElementById("email").value,
+        contra: document.getElementById("validationCustom05").value,
+        direccion: document.getElementById("validationCustom03").value,
+        region: document.getElementById("validationCustom04").value
+    };
+
+    localStorage.setItem("usuarioAlkeWallet", JSON.stringify(datosUsuario));
+
+    alert("Datos guardados correctamente en AlkeWallet 💳");
+    });
+    </script>
+
+
+
+
+<!-- 
+Formulario de registro js pa guardar informacion de local storage en html
+
+    <div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+            Información registrada en AlkeWallet
+            </div>
+            <div class="card-body">
+            <p><strong>Nombres:</strong> <span id="verNombres"></span></p>
+            <p><strong>Apellidos:</strong> <span id="verApellidos"></span></p>
+            <p><strong>Email:</strong> <span id="verEmail"></span></p>
+            <p><strong>Dirección:</strong> <span id="verDireccion"></span></p>
+            <p><strong>Región:</strong> <span id="verRegion"></span></p>
+            </div>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <script>
+    function mostrarDatosUsuario() {
+    const datosGuardados = localStorage.getItem("usuarioAlkeWallet");
+
+    if (!datosGuardados) return;
+
+    const usuario = JSON.parse(datosGuardados);
+
+    document.getElementById("verNombres").textContent = usuario.nombres || "-";
+    document.getElementById("verApellidos").textContent = usuario.apellidos || "-";
+    document.getElementById("verEmail").textContent = usuario.email || "-";
+    document.getElementById("verDireccion").textContent = usuario.direccion || "-";
+    document.getElementById("verRegion").textContent = usuario.region || "-";
+    }
+
+    window.addEventListener("DOMContentLoaded", mostrarDatosUsuario);
+    </script>
+
+-->
+        
+
+    </header>
+    
+</body>
+</html>

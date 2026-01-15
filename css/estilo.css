@@ -1,0 +1,36 @@
+/* Reset básico opcional */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar roja */
+#navbar {
+    background-color: #8B1E1E !important;
+}
+
+/* Color del texto del navbar */
+#navbar .nav-link,
+#navbar .navbar-brand {
+    color: #3A2A28;
+}
+
+/* Color al pasar el mouse */
+#navbar .nav-link:hover {
+    color: #3A2A28;
+}
+
+/* Estilo para el cuerpo de la página */
+body {
+    padding-top: 70px; /* Espacio para el navbar fijo */
+    font-family: Arial, sans-serif;
+    background-color: #F6EFEF !important;
+    color: #3A2A28;
+}
+#balance {
+    color: #2E2E2E;
+    font-size: 24px;
+    margin-bottom: 20px;
+    background-color: hwb(0 20% 44%) !important;
+}
